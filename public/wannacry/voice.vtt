@@ -1,0 +1,92 @@
+1
+00:00:00,100 --> 00:00:04,179
+Marcus Hutchins accidentally hit the brakes on the biggest ransomware outbreak in history.
+
+2
+00:00:04,129 --> 00:00:06,731
+It was Friday, May 12, 2017.
+
+3
+00:00:06,731 --> 00:00:09,574
+WannaCry was spreading across networks around the world.
+
+4
+00:00:09,574 --> 00:00:13,101
+It encrypted files, displayed a ransom screen, and demanded payment.
+
+5
+00:00:13,101 --> 00:00:17,194
+Marcus was a twenty-three-year-old malware analyst in a small apartment in Los Angeles.
+
+6
+00:00:17,194 --> 00:00:20,351
+He grabbed a sample and ran it inside a controlled virtual machine.
+
+7
+00:00:20,351 --> 00:00:24,712
+That's when a strange name appeared: iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea dot com.
+
+8
+00:00:24,712 --> 00:00:27,527
+Buried in the malware was a check for that internet address.
+
+9
+00:00:27,527 --> 00:00:29,861
+If the address worked, the malware stopped.
+
+10
+00:00:29,861 --> 00:00:32,175
+If it failed, WannaCry kept spreading.
+
+11
+00:00:32,175 --> 00:00:35,685
+Marcus bought the domain for about ten dollars and pointed it somewhere harmless.
+
+12
+00:00:35,685 --> 00:00:37,351
+It was called sinkholing.
+
+13
+00:00:37,351 --> 00:00:39,620
+The sample's check now found a live address.
+
+14
+00:00:39,620 --> 00:00:42,351
+The ransomware shut itself down in Marcus's machine.
+
+15
+00:00:42,351 --> 00:00:46,092
+It was a kill switch, almost certainly added by the attackers as a safety check.
+
+16
+00:00:46,092 --> 00:00:48,240
+Then Marcus published the domain name.
+
+17
+00:00:48,240 --> 00:00:51,962
+Network defenders worldwide began to register and monitor the same patterns.
+
+18
+00:00:51,962 --> 00:00:53,888
+The first global surge slowed.
+
+19
+00:00:53,888 --> 00:00:55,620
+But this was not a cure.
+
+20
+00:00:55,620 --> 00:00:57,990
+Thousands of machines were already infected.
+
+21
+00:00:57,990 --> 00:01:02,157
+Hospitals and businesses still had to patch the Windows vulnerability and clean their systems.
+
+22
+00:01:02,157 --> 00:01:04,749
+Marcus had studied a suspicious line of code.
+
+23
+00:01:04,749 --> 00:01:08,620
+One harmless-looking domain name helped contain a crisis that began to spread that morning.
+
